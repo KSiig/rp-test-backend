@@ -3,3 +3,4 @@ feat: add retention periods
 fix: worker no longer retries a cancelled export
 feat: benchmark endpoint returns per-team totals
 x
+feat: retention periods per workspace
