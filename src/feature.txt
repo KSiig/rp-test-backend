@@ -4,3 +4,4 @@ fix: worker no longer retries a cancelled export
 feat: benchmark endpoint returns per-team totals
 x
 feat: retention periods per workspace
+fix: export keeps the selected date range
